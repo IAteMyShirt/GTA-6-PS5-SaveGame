@@ -24,7 +24,7 @@ A quick reference and resource hub for decrypting, encrypting, and importing PS5
 | **iOS App** (Unsigned IPA) | `v13.0.1` | [PS5Upload-13.0.1-ios-unsigned.ipa](https://github.com/phantomptr/ps5upload/releases/download/v13.0.1/PS5Upload-13.0.1-ios-unsigned.ipa) |
 | **Android App** (APK) | `v13.0.1` | [PS5Upload-13.0.1-android.apk](https://github.com/phantomptr/ps5upload/releases/download/v13.0.1/PS5Upload-13.0.1-android.apk) |
 | **Windows App** (x64 ZIP) | `v13.0.1` | [PS5Upload-13.0.1-win-x64.zip](https://github.com/phantomptr/ps5upload/releases/download/v13.0.1/PS5Upload-13.0.1-win-x64.zip) |
-| **All Releases** | `v13.0.1` | [GitHub Releases Page](https://github.com/phantomptr/ps5upload/releases/tag/v13.0.1) |
+| **All Releases** | `All` | [GitHub Releases Page](https://github.com/phantomptr/ps5upload/releases/tag/v13.0.1) |
 
 ---
 
