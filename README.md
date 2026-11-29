@@ -45,9 +45,3 @@ Download **[Garlic SaveMgr (v2.0.2)](https://github.com/earthonion/garlic-savemg
 - **Google Drive Mirror:** [Download Save File](https://drive.google.com/file/d/10DTzhYnTrA2-8dJ6h-6bvez1iK1zL3kP/view?usp=drivesdk) *(Safe re-upload/mirror of the Gofile link below)*
 - **Original Upload (All Saves):** [Gofile Link](https://gofile.io/d/d3CDCHU7)
   - **Tip:** The specific file you are likely looking for is `sding_SAVEDATASARC0002`. If importing that alone doesn't work, import all of them and it will show up.
-
----
-
-## 💬 Support
-
-If you have any questions or run into issues, feel free to open an issue, drop a comment, or send a DM—happy to help!
