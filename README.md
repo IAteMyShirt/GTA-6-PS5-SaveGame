@@ -33,7 +33,7 @@ Download **[Garlic SaveMgr (v2.0.2)](https://github.com/earthonion/garlic-savemg
 
 ## 💾 Game Save Downloads
 
-> **Note:** Google Drive may flag these archives with a virus warning—this is a standard false positive for encrypted console save files.
+> **Note:** Google Drive may flag these archives with a virus warning—this is a standard false positive for encrypted console save files. You can also get them from [`Releases`](https://github.com/IAteMyShirt/GTA-6-PS5-SaveGame/releases)
 
 ### General PS5 Saved Games
 - **Google Drive Folder:** [PS5 Saved Games](https://drive.google.com/drive/folders/1MpV8pxlylFocmJla6rNv1vCUYZ4mOHmp?usp=sharing)
